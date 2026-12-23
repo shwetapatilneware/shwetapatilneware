@@ -1,83 +1,35 @@
-<div align="center">
+ # Hi there, I'm Shweta Patil! 👋
 
-# Hi, I'm Shweta Patil 👋
-
-### Third-year Computer Science Engineering student | Aspiring Software Developer & Data Analytical 
-
-I’m a Computer Science Engineering student interested in building practical projects, strengthening my programming skills, and learning through hands-on development and also interested in handling data and analysing it .
-
-[![GitHub](https://img.shields.io/badge/GitHub-shwetapatilneware-181717?style=for-the-badge&logo=github)](https://github.com/shwetapatilneware)
-
-</div>
+🎓 **3rd Year B.Tech Computer Science Student** at Jhulelal Institute of Technology, Nagpur  
+💡 Passionate about **Data Analytics**, **Geospatial Analysis (GIS)**, and **Web Development**
 
 ---
 
-## 👩‍💻 About Me
-
-- 🎓 B.Tech / B.E. in Computer Science Engineering
-- 📍 Nagpur, Maharashtra, India
-- 💼 Interested in internship opportunities
-- 🌱 Currently learning and improving my software development skills
-- 🎯 Goal: build useful projects and grow as a developer or to become an data analyzer
-
-## 🧰 Skills & Technologies
-
-The following are the technologies I want to showcase and develop further. The icons are logos, not claims of repository usage.
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/python/python-original.svg" alt="Python" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/typescript/typescript-original.svg" alt="TypeScript" height="48" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/docker/docker-original.svg" alt="Docker" height="48" />
-</p>
-
-## 📊 GitHub Statistics
-
-<!-- Automatically updated profile statistics -->
-<div align="center">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shwetapatilneware&show_icons=true&hide_border=true&rank_icon=github)](https://github.com/shwetapatilneware)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shwetapatilneware&layout=compact&hide_border=true)](https://github.com/shwetapatilneware)
-
-</div>
-
-### 2025 Activity (previous calendar year)
-
-| Metric | 2025 result |
-|---|---:|
-| Stars earned by my repositories | Not independently verifiable as a 2025 total |
-| Commits made in 2025 | Not available from the accessible public profile snapshot |
-| Pull requests opened in 2025 | Not available from the accessible public profile snapshot |
-| Total contributions in 2025 | Not available from the accessible public profile snapshot |
-
-**Important:** Commits and total contributions are different metrics. GitHub's total contribution count can include commits, pull requests, issues, and code reviews. I have left unavailable 2025 figures unreported rather than estimating them.
-
-Current public repository snapshot: **2 public repositories**. Both visible repositories currently show **0 stars each**. The profile's separate “Stars” tab represents repositories starred by the account, not stars earned by its own repositories.
-
-## 🗂️ Languages Used
-
-The two public repositories visible during profile review (`myfirstrepo` and `workshop-`) did not expose source-code language data in the accessible repository pages. Therefore, I can't responsibly list a repository language breakdown yet.
-
-The **Top Languages** card above updates automatically as GitHub can detect languages in the public repositories. Its percentages are based on code size, not skill level or time spent coding.
-
-## 🌱 First Contribution
-
-My first contribution link and date are not yet confirmed from the public profile information available. I’ll add the repository, pull request, or issue link here once it is identified.
-
-## 💼 Portfolio
-
-**Planned** — I plan to create a portfolio website to present my profile, skills, projects, and contact information.
-
-## 🛒 E-commerce Project
-
-**Planned** — I plan to build an e-commerce application as a practical project. The scope, features, and technology stack will be added here after development begins.
+## 🧑‍💻 About Me
+- 🔭 Currently building beginner-friendly web apps like **Student Task Manager** and data analytics projects.
+- 🌱 Currently learning **Data Analytics**, **SQL**, and **JavaScript**.
+- 🏆 Active participant in hackathons & challenges (CODEFORGE 2026, TVS Credit E.P.I.C. 8.0, Myntra WeForShe Hackerramp).
+- ⚡ Fun fact: I love competing in college sports like kabaddi, kho-kho, and relay!
 
 ---
 
-<div align="center">
+## 🛠️ Technical Skills
+![Skills](https://skillicons.dev/icons?i=html,css,js,python,java,postgres,vscode,git,github)
 
-⭐ Thanks for visiting my profile!
+- **Languages:** Python, Java, SQL, HTML, CSS, JavaScript
+- **Data & GIS:** GeoPandas, Matplotlib, ArcPy, ArcGIS API, Orange Data Mining
+- **Tools & Databases:** VS Code, Google Colab, PostgreSQL, Supabase
 
-</div>
+---
+
+## 🚀 Projects
+- **[Student Task Manager](https://github.com/shwetapatilneware/Student-TAsk-Manager)** — A responsive web app built with HTML, CSS, and JavaScript to organize assignments and exam prep.
+- **City Flow Connect** — Real-time city event-fabric and multi-department routing prototype (CODEFORGE 2026).
+- **Smart Agriculture Advisory Portal** — Data analytics support for intelligent indoor agriculture monitoring.
+
+---
+
+## 🤝 Connect With Me
+- **LinkedIn:** [shweta-patil-49298641a](https://linkedin.com/in/shweta-patil-49298641a)
+- **Email:** shwetapatilneware@gmail.com
+
