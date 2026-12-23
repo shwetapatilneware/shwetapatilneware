@@ -2,9 +2,9 @@
 
 # Hi, I'm Shweta Patil 👋
 
-### Third-year Computer Science Engineering student | Aspiring Software Developer
+### Third-year Computer Science Engineering student | Aspiring Software Developer & Data Analytical 
 
-I’m a Computer Science Engineering student interested in building practical projects, strengthening my programming skills, and learning through hands-on development.
+I’m a Computer Science Engineering student interested in building practical projects, strengthening my programming skills, and learning through hands-on development and also interested in handling data and analysing it .
 
 [![GitHub](https://img.shields.io/badge/GitHub-shwetapatilneware-181717?style=for-the-badge&logo=github)](https://github.com/shwetapatilneware)
 
@@ -18,7 +18,7 @@ I’m a Computer Science Engineering student interested in building practical pr
 - 📍 Nagpur, Maharashtra, India
 - 💼 Interested in internship opportunities
 - 🌱 Currently learning and improving my software development skills
-- 🎯 Goal: build useful projects and grow as a developer
+- 🎯 Goal: build useful projects and grow as a developer or to become an data analyzer
 
 ## 🧰 Skills & Technologies
 
